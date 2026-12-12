@@ -6,7 +6,7 @@ I enjoy taking projects from implementation through testing, CI/CD, packaging, a
 
 **[Portfolio & case studies](https://portfolio-site-orpin-five-52.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/harsh-prajapati-2832b4237/)
 
-My portfolio brings together the projects below, their engineering decisions, testing evidence, and links to source code and releases. Built with Next.js and TypeScript, statically deployed on Vercel, and updated through GitHub.
+My portfolio covers selected projects, the decisions behind them and how I tested them. I built it with Next.js and TypeScript and deploy it to Vercel through GitHub.
 
 ## 🚀 Featured Projects
 
@@ -64,6 +64,18 @@ Original C++20/OpenGL platformer built around physics-aware procedural level gen
 
 🔗 [Repository](https://github.com/Ken-2004/cavernbloom)  
 🔗 [v0.1.0 Release](https://github.com/Ken-2004/cavernbloom/releases/tag/v0.1.0)
+
+---
+
+### Hemlight
+
+A village travels on a giant moth. In each of 15 puzzles, players balance the wings and keep cottages warm. Moving a kiln closer to the centre reduces its leverage, but it still has to sit next to a cottage.
+
+I separated the JavaScript rules from the SVG board. A second implementation in Node.js checks all 4,096 boards per level. Across 61,440 checks it found 22 winning arrangements, with at least one for every level. A regression test also checks that reviewing a finished game preserves the final score.
+
+The game runs offline from one HTML file, with keyboard controls, local saves and optional Web Audio. I used AI assistance for code, artwork and testing.
+
+[Game and offline instructions](https://github.com/Ken-2004/Hemlight) · [Gameplay screenshot](https://github.com/Ken-2004/Hemlight/blob/main/docs/hemlight.png) · [Rule tests](https://github.com/Ken-2004/Hemlight/blob/main/test-hemlight.cjs)
 
 ---
 
