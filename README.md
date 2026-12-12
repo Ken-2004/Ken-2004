@@ -27,6 +27,18 @@ Published open-source TypeScript/Node.js CLI for checking Git repository release
 
 ---
 
+### SpaceFit
+
+I built SpaceFit to check whether measured furniture fits before moving it. The same 3D editor runs in the browser and offline on Windows. It flags overlaps, pieces outside the walls and furniture taller than the ceiling. Rooms save on the device and can move between editions as JSON.
+
+I tested the installer and portable edition on Windows with external networking blocked, including native file dialogs and restoring a room after a restart.
+
+**Built with** React, TypeScript, Three.js and Electron.
+
+[Open the planner](https://spacefit-3d-harsh.tangy-owl-6857.chatgpt.site) · [SpaceFit on GitHub](https://github.com/Ken-2004/spacefit-releases)
+
+---
+
 ### National Historic Sites Explorer
 
 Full-stack application for discovering Canadian National Historic Sites, filtering locations, viewing detailed site information, managing accounts, and saving favourites.
